@@ -1,6 +1,6 @@
 [package]
 name = "tts-backend"
-version = "0.3.2"
+version = "0.7.3"
 description = "TTS (speech synthesis) feature plugin backend for companion-tauri (Supertonic ONNX)"
 authors = ["Companion Lab"]
 license = "MIT"
