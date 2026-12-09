@@ -686,7 +686,7 @@ dependencies = [
 
 [[package]]
 name = "tts-backend"
-version = "0.7.3"
+version = "0.7.4"
 dependencies = [
  "anyhow",
  "companion-plugin-sdk",
